@@ -66,6 +66,10 @@ npx ts-node db/seed.ts
 
 npm run seed
 
+
+
+![Design Sketch](docs/design-sketch.png)
+
 sqlite3 data.db
 .tables
 SELECT \* FROM orders;
